@@ -224,3 +224,31 @@ window.addEventListener("load", function() {
 showProducts();
 updateCart();
 displayReviews();
+// THARAK DAIRY MUSIC CONTROLS
+
+const dairyMusic = document.getElementById("dairyMusic");
+const musicOn = document.getElementById("musicOn");
+const musicOff = document.getElementById("musicOff");
+const musicMessage = document.getElementById("musicMessage");
+
+// MUSIC ON
+musicOn.addEventListener("click", function() {
+
+    dairyMusic.play()
+        .then(function() {
+            musicMessage.textContent = "Enjoy listening to Tharak Dairy music!";
+        })
+        .catch(function() {
+            musicMessage.textContent = "Unable to play. Please check your audio file.";
+        });
+
+});
+
+// MUSIC OFF
+musicOff.addEventListener("click", function() {
+
+    dairyMusic.pause();
+
+    musicMessage.textContent = "Music paused.";
+
+});

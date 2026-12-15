@@ -540,3 +540,58 @@ body.dark .checklist-card {
         height: 50px;
     }
 }
+/* AUDIO SECTION */
+
+.audio-section {
+    background: var(--light-green);
+}
+
+.audio-card {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+.audio-card h3 {
+    color: var(--dark-green);
+    margin-bottom: 20px;
+}
+
+.audio-card audio {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.music-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+body.dark .audio-card {
+    background: #1d3024;
+}
+/* VIDEO SECTION */
+
+.video-section {
+    background: white;
+}
+
+.video-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 15px;
+    background: var(--light-green);
+    border-radius: 15px;
+}
+
+.video-card video {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
