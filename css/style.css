@@ -23,7 +23,7 @@ html {
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: 'Poppins', sans-serif;
     background: var(--background);
     color: var(--text);
     line-height: 1.6;
@@ -594,4 +594,73 @@ body.dark .audio-card {
     width: 100%;
     display: block;
     border-radius: 10px;
+}
+
+/* YOUTUBE SECTION */
+
+.youtube-section {
+    background: var(--light-green);
+}
+
+.youtube-card {
+    max-width: 750px;
+    margin: auto;
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.youtube-card iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* LAB 2 JAVASCRIPT SECTION */
+
+.lab2-js-section {
+    background: var(--light-green);
+}
+
+.lab2-js-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+.lab2-js-card h3 {
+    color: var(--dark-green);
+    margin-bottom: 20px;
+}
+
+.lab2-js-card button {
+    margin: 8px;
+}
+
+#lab2Message {
+    margin-top: 20px;
+    color: var(--dark-green);
+    font-weight: 600;
+}
+
+body.dark .lab2-js-card {
+    background: #1d3024;
+}
+.hero {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.lab2-highlight {
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
 }

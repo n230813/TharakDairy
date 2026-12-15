@@ -252,3 +252,49 @@ musicOff.addEventListener("click", function() {
     musicMessage.textContent = "Music paused.";
 
 });
+window.addEventListener("load", function () {
+  dairyMusic.play().catch(function () {
+    musicMessage.textContent =
+      "Tap Music On to start the music.";
+  });
+});
+
+// LAB 2 JAVASCRIPT DEMONSTRATION
+
+const visitButton = document.getElementById("visitButton");
+const nameButton = document.getElementById("nameButton");
+const lab2Message = document.getElementById("lab2Message");
+
+// CONFIRM FUNCTION
+visitButton.addEventListener("click", function () {
+
+    let answer = confirm("Do you want to explore Tharak Dairy?");
+
+    if (answer) {
+        alert("Thank you for visiting Tharak Dairy!");
+        lab2Message.textContent = "Enjoy exploring our dairy products!";
+    } else {
+        lab2Message.textContent = "You can explore whenever you like.";
+    }
+
+});
+
+// PROMPT FUNCTION
+nameButton.addEventListener("click", function () {
+
+    let visitorName = prompt("Please enter your name:");
+
+    if (visitorName !== null && visitorName.trim() !== "") {
+
+        lab2Message.textContent =
+            "Welcome " + visitorName.trim() + "! Thank you for visiting Tharak Dairy.";
+
+    } else if (visitorName !== null) {
+
+        alert("Please enter a valid name.");
+
+    }
+
+});
+
+

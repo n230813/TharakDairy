@@ -1,6 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  
+  <!-- FONT AWESOME CDN -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<!-- ANIMATE.CSS CDN -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <!-- FONT AWESOME CDN -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<!-- ANIMATE.CSS CDN -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Tharak Dairy - fresh dairy products for your family.">
@@ -8,6 +23,14 @@
   <link rel="icon" href="images/allproducts.jpeg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
+  <!-- INTERNAL CSS -->
+<style>
+    .lab2-highlight {
+        color: darkgreen;
+        font-weight: bold;
+        text-align: center;
+    }
+</style>
 </head>
 <body>
   <header id="top">
@@ -37,13 +60,16 @@
         <button id="themeButton" class="icon-button" aria-label="Toggle theme">☾</button>
       </div>
     </nav>
+     
   </header>
 
   <main>
     <section class="hero section" id="home">
       <div class="hero-copy">
         <p class="eyebrow">FRESHNESS YOU CAN TRUST</p>
-        <h1>Welcome to <span>Tharak Dairy</span></h1>
+        <h1 class="animate__animated animate__fadeInDown">
+    Welcome to <span>Tharak Dairy</span>
+</h1>
         <h2 id="greeting">Fresh goodness for every home.</h2>
         <p>From everyday milk to delicious dairy treats, bring home freshness and quality you can feel.</p>
         <div class="hero-buttons">
@@ -119,6 +145,27 @@
 
 </section>
 
+<!-- YOUTUBE VIDEO SECTION -->
+<section class="section youtube-section" id="youtube">
+
+    <div class="section-heading">
+        <p class="eyebrow">EXPLORE DAIRY</p>
+        <h2>Learn About Dairy Farming</h2>
+        <p>Watch this educational video about dairy farming.</p>
+    </div>
+
+    <div class="youtube-card">
+        <iframe
+            src="https://www.youtube.com/embed/Jm2cXbzTBSA"
+            title="Educational Dairy Farming Video"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+</section>
+
+
     <section class="section about" id="about">
       <div class="section-heading">
         <p class="eyebrow">OUR STORY</p>
@@ -127,7 +174,10 @@
       </div>
       <div class="two-columns">
         <div class="soft-card">
-          <h3>Why choose Tharak Dairy?</h3>
+          <h3>
+    <i class="fa-solid fa-cow"></i>
+    Why choose Tharak Dairy?
+</h3>
           <ul>
             <li>Fresh dairy products prepared with care</li>
             <li>Simple ordering process</li>
@@ -272,16 +322,61 @@
         <p>📍 Address: cherlopalem village,kovur(mand),nellore(dist),Andhrapradesh</p>
         
     </section>
+    <!-- LAB 2 JAVASCRIPT DEMONSTRATION -->
+<section class="section lab2-js-section" id="lab2-js">
+
+    <div class="section-heading">
+        <p class="eyebrow">INTERACTIVE EXPERIENCE</p>
+        <h2>Explore Tharak Dairy</h2>
+        <p>Try our interactive features!</p>
+    </div>
+
+    <div class="lab2-js-card">
+
+        <h3>Welcome to Tharak Dairy!</h3>
+
+        <!-- INLINE JAVASCRIPT -->
+        <button class="button primary"
+            onclick="alert('Welcome to Tharak Dairy!')">
+            Show Welcome Message
+        </button>
+
+        <!-- EVENT LISTENER BUTTONS -->
+        <button class="button outline" id="visitButton" type="button">
+            Visit Confirmation
+        </button>
+
+        <button class="button outline" id="nameButton" type="button">
+            Enter Your Name
+        </button>
+
+        <p id="lab2Message">
+            Click a button to explore our features.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- INTERNAL JAVASCRIPT -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        console.log("Tharak Dairy website loaded successfully.");
+    });
+</script>
+
 
     
   </main>
 
   <button id="backToTop" class="back-top" aria-label="Back to top">↑</button>
+  
   <footer>
     <a class="footer-brand" href="#home">YTH · Tharak Dairy</a>
     <p>Pure freshness, from our family to yours.</p>
     <p>© <span id="year"></span> Tharak Dairy. All rights reserved.</p>
     <a href="#top">Back to Top ↑</a>
+
   </footer>
 </body>
 </html>
